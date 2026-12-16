@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Osteria da Huldi · Pasta, Aperitivo, Vino</title>
+  <meta name="claude:search" content="Zweisprachiger Onepager einer Osteria mit Menü, Über uns, Über Huldi und Private Anlässe. Terracotta Hintergrund mit beiger Schrift, Vintage-Fotos und einem Ravioli-Cursor, der Tomatensauce hinterlässt. Restaurant Webseite, Pasta, Aperitivo, Vino.">
+  <meta name="description" content="Osteria da Huldi an der Dorfstrasse: hausgemachte Pasta, italienisch inspirierte Küche und gelebte Gastfreundschaft.">
+  <link rel="icon" type="image/svg+xml" href="fotos/favicon.svg">
+  <link rel="icon" type="image/png" href="fotos/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=La+Belle+Aurore&family=Port+Lligat+Slab&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation: klein, oben, Icon links -->
+  <header class="nav" id="top">
+    <a class="nav__icon" href="#top" aria-label="Da Huldi, nach oben">
+      <img src="fotos/h-beige.svg" alt="Da Huldi" width="945" height="1015">
+    </a>
+
+    <nav class="nav__links" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="#menu" data-en="Menu">Menü</a></li>
+        <li><a href="#about-us" data-en="About Us">Über uns</a></li>
+      </ul>
+      <ul>
+        <li><a href="#about-huldi" data-en="About Huldi">Über Huldi</a></li>
+        <li><a href="#events" data-en="Private Events / Large Parties">Private Anlässe / Grosse Gruppen</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Sprache">
+        <button type="button" data-lang="de" aria-pressed="true">DE</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="nav__cta" href="#visit" data-en="Find us">Besuch uns</a>
+    </div>
+
+    <button class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Navigation öffnen"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 6h18M2 11h18M2 16h18" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#menu" data-en="Menu">Menü</a>
+    <a href="#about-us" data-en="About Us">Über uns</a>
+    <a href="#about-huldi" data-en="About Huldi">Über Huldi</a>
+    <a href="#events" data-en="Private Events / Large Parties">Private Anlässe / Grosse Gruppen</a>
+    <a href="#visit" data-en="Find us">Besuch uns</a>
+    <div class="lang lang--mobile" role="group" aria-label="Sprache">
+      <button type="button" data-lang="de" aria-pressed="true">DE</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1 class="hero__logo">
+      <img src="fotos/logo-zentriert.svg" alt="Da Huldi. Pasta, Aperitivo, Vino" width="1189" height="793">
+    </h1>
+
+    <a class="hero__scroll" href="#menu" aria-label="Weiter nach unten">
+      <svg viewBox="0 0 16 20" aria-hidden="true"><path d="M8 1v17M2 12l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </a>
+  </section>
+
+  <div class="divider"><span class="script">walk-in only</span></div>
+
+  <main>
+
+    <!-- Menü: zwei Karten auf dem gedeckten Tisch -->
+    <section id="menu" class="menu">
+      <div class="menu__table">
+        <img class="menu__bg" src="fotos/tisch.jpg" alt="" width="2000" height="1334" loading="lazy">
+        <div class="menu__cards">
+          <a class="card card--food" href="menu/food-wine-da-huldi.pdf" target="_blank" rel="noopener">
+            <span class="card__inner">
+              <img class="card__h" src="fotos/favicon.svg" alt="" width="64" height="64">
+              <span class="card__title script" data-en="Food &amp; Wine">Essen &amp; Wein</span>
+              <span class="card__cta" data-en="Full menu">Ganze Karte</span>
+            </span>
+          </a>
+          <a class="card card--drinks" href="menu/getraenke-karte-da-huldi.pdf" target="_blank" rel="noopener">
+            <span class="card__inner">
+              <img class="card__h" src="fotos/favicon.svg" alt="" width="64" height="64">
+              <span class="card__title script" data-en="Drinks">Getränke</span>
+              <span class="card__cta" data-en="Full menu">Ganze Karte</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about-us" class="section">
+      <div class="container split">
+        <div class="split__text reveal">
+          <h2 data-en="Our Osteria">Unsere Osteria</h2>
+          <p data-en="The idea is simple: relaxed in the morning, sociable in the afternoon and enjoyable in the evening. A place for a coffee, a plate of fresh pasta, an aperitivo or a relaxed dinner with friends.">Die Idee ist einfach: unkompliziert am Morgen, gesellig am Nachmittag und genussvoll am Abend. Ein Ort für einen Kaffee, einen Teller frische Pasta, einen Aperitivo oder ein entspanntes Abendessen mit Freunden.</p>
+          <p data-en="The cooking at Huldi is inspired by the simple yet refined cuisine of Italian osterias. In Italy, food is more than a pleasure, it is a way of life that brings people together. That is why our dishes are made for sharing: placed in the middle of the table, tasted together and enjoyed with one another. Buon appetito.">Die Küche im Huldi ist von der einfachen, aber raffinierten Küche italienischer Osterien inspiriert. In Italien ist Essen mehr als Genuss, es ist ein Lebensgefühl, das Menschen zusammenbringt. Unsere Gerichte sind deshalb zum Teilen gedacht: in die Mitte des Tisches gestellt, gemeinsam probiert und miteinander genossen. Buon appetito.</p>
+        </div>
+        <figure class="photo photo--tilt-right reveal">
+          <img src="fotos/huldi_1.jpg" alt="Historisches Foto: ein Paar lacht über der Speisekarte, handschriftlich: was gits hüt?" width="480" height="572" loading="lazy">
+        </figure>
+      </div>
+
+    </section>
+
+    <div class="divider"><span class="script">a family story</span></div>
+
+    <!-- About Huldi -->
+    <section id="about-huldi" class="section">
+      <div class="container split split--reverse">
+        <div class="split__text reveal">
+          <h2 data-en="Who was Huldi?">Wer war Huldi?</h2>
+          <blockquote class="quote" data-en="“The name Huldi is a tribute to the great-grandmother of the three Michel brothers.”">«Der Name Huldi ist eine Hommage an die Urgrossmutter der drei Michel Brüder.»</blockquote>
+          <p class="placeholder">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+        <div class="photo-stack reveal">
+          <figure class="photo photo--tilt-left">
+            <img src="fotos/huldi_2.jpg" alt="Historisches Foto: Huldi mit dem Chevrolet vor dem Hotel Gletschergarten" width="1000" height="710" loading="lazy">
+          </figure>
+          <figure class="photo photo--tilt-right photo--offset">
+            <img src="fotos/huldi_3.jpg" alt="Historisches Foto: Huldi in geselliger Runde am Stammtisch" width="640" height="434" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private Events / Large Parties -->
+    <section id="events" class="section section--events">
+      <div class="container events reveal">
+        <h2 data-en="Long tables, full plates">Lange Tafeln, volle Teller</h2>
+        <p class="events__lead" data-en="Birthdays, family celebrations, company dinners or simply a big group: we are happy to open our doors for private events and larger parties.">Geburtstag, Familienfest, Firmenessen oder einfach eine grosse Runde: Für private Anlässe und grössere Gruppen öffnen wir gerne unsere Türen.</p>
+        <p data-en="Tell us about your event, how many of you there are and which date you have in mind. We will get back to you with a proposal.">Erzähl uns von deinem Anlass, wie viele ihr seid und an welches Datum du denkst. Wir melden uns mit einem Vorschlag.</p>
+        <a class="button" href="mailto:pasta@da-huldi.ch?subject=Anfrage%20Private%20Event" data-en="Send an inquiry &amp;rarr;">Anfrage senden &rarr;</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer: Adresse, Kontakt, Öffnungszeiten -->
+  <footer class="footer" id="visit">
+    <div class="container">
+      <div class="footer__head">
+        <h2 data-en="Come by">Komm vorbei</h2>
+        <p class="footer__walkin script">walk-in only</p>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h3 data-en="Address">Adresse</h3>
+          <p>Osteria da Huldi<br>Dorfstrasse 119<br>3818 Grindelwald</p>
+        </div>
+        <div>
+          <h3 data-en="Contact">Kontakt</h3>
+          <p><a href="mailto:pasta@da-huldi.ch">pasta@da-huldi.ch</a><br>
+             <a href="tel:+41338530000">+41 33 853 00 00</a><br>
+             <a href="https://www.instagram.com/osteriadahuldi1906/" target="_blank" rel="noopener">Instagram</a></p>
+        </div>
+        <div>
+          <h3 data-en="Opening hours">Öffnungszeiten</h3>
+          <ul class="hours">
+            <li class="hours__main"><span data-en="Tuesday – Saturday">Dienstag – Samstag</span><span>8.00 – 23.30</span></li>
+            <li><span data-en="Coffee &amp; aperitif">Kaffee &amp; Aperitif</span><span data-en="all day">ganzer Tag</span></li>
+            <li><span data-en="Lunch Thu &amp; Fri">Mittagessen Do &amp; Fr</span><span>11.30 – 14.00</span></li>
+            <li><span data-en="Dinner">Abendessen</span><span data-en="from 18.00">ab 18.00</span></li>
+            <li><span data-en="Sunday &amp; Monday">Sonntag &amp; Montag</span><span data-en="closed">geschlossen</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <span>© 2026 Osteria da Huldi</span>
+      <span class="footer__legal">
+        <a href="impressum.html" data-en="Legal notice">Impressum</a>
+        <a href="datenschutz.html" data-en="Privacy policy">Datenschutz</a>
+      </span>
+      <a href="#top" data-en="back to top &amp;uarr;">nach oben &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Ravioli Cursor -->
+  <canvas class="sauce" aria-hidden="true"></canvas>
+  <div class="farfalle" aria-hidden="true">
+    <svg class="cur" viewBox="0 0 842.15 881.3" width="44" height="46" fill="currentColor"><path d="M331.01,61.27c23.94-41.06,60.99-44.76,112.45-19.55,21.13,10.31,60.72,2.23,82.2-12.05C570.3,0,609.91-13.43,659.04,18.09c10.78,7,31.52-1.17,47.65-2.81,29.98-2.92,63.83-16.55,88.62-6.73,34.45,13.52,18.9,49.52,13.55,79.39-3.91,21.9,4.93,45.91,3,68.47-3,34.74-11.28,68.88-15.36,103.59-2.16,17.93-6.34,39.52,1.16,53.81,19.74,37.55,19.93,70.84,1.85,109.36-8.57,18.28-8.08,44.34-3.11,64.88,11.2,46.5,20.04,90.63-8.36,134.82-5.54,8.66.19,24.62.66,37.16,1.27,29.57,7.58,60.11,1.66,88.21-3.59,17.05-27.91,44.18-39.87,42.63-81.63-10.5-160.52,60.11-242.92,7.67-5.04-3.2-17.01-.27-23.24,3.7-37.55,23.54-72.27,11.97-109.45-2.73-17.01-6.7-44.84-8.55-57.97.88-51.67,37.26-102.25,26.17-150.49.69-25.79-13.63-41.92-15.17-66.83.96-53.14,34.24-91.05,12.85-92.23-49.92-.88-53.1-23.83-108.26,16.05-158.64,6.73-8.57-1.74-28.7-2.23-43.48-.58-18-7.89-42.8.97-52.83,35.51-39.69,22.19-81.13,10.5-122.19-9.24-32.47-5.74-59.42,20.63-81.12,28.81-23.75,20.15-47.95,11.89-79.97-11.89-45.79-15.28-95.82-11.7-143.08,2.65-33.75,53.79-50.8,95.16-43.49,23.24,4.01,48.14-1.35,71.2,3.13,34.43,6.81,67.88,18.59,111.17,30.83M57.35,740.27c42.03-6.62,76.58-23.17,101.17-13.71,52.84,20.41,99.43,34.84,148.27-5.95,7.47-6.21,23.06-6.89,33.75-4.66,53.61,11.09,105.64,34.93,161.68,4.39,9.81-5.35,30.17,10.51,46.21,14.09,20.82,4.58,44.15,13.81,62.74,8.38,37.83-11.2,73.16-30.85,103.71-44.46-1.47-29.78-16.25-71.11-1.77-90.78,30.25-41.13,23.63-76.65,9.62-116.82-12.05-34.53-14.09-66.16,8.66-99.6,8.08-11.89-1.66-35.8-3.39-54.18-2.81-28.9-18.78-66.93-6.13-84.83,35.41-50.49,17.2-96.4,11.28-130.07-39.67-13.61-68.58-25.77-98.55-32.87-19.93-4.69-49.23-11.11-61.08-1.18-47.95,40.09-99.13,40.87-155.25,29.2-11.58-2.44-28.62,1.55-37.37,9.24-38.25,33.18-74.23,29.87-113.03,1.55-11.69-8.55-27.55-14.01-42.13-15.86-25.01-3.01-50.68-3.89-75.78-2.04-14.7,1.07-38.82,6.43-41.25,14.89-6.12,21.2-8.85,47.64-1.27,67.61,16.05,42.22,33.28,83.66-3.9,120.52-22.66,22.56-24.59,44.07-17.01,71.39,4.39,15.97,10.6,32.99,9.14,48.85-6.12,64.1-14.78,128.1-22.85,192.02-4.97,38.81-10.4,77.52-15.48,114.88Z"/><path d="M695.77,859.59c57.57-10.7,107.1-31.02,136.08-96.11,21.97,50,5.43,82.59-18.21,100.87-33.94,26.47-76.46,19.66-117.87-4.77"/><path d="M576.34,216.15c-73.93,3.23-142.7,6.32-211.58,9.35-.3-5.65-.5-11.39-.77-17.04,69.85-31.91,144.75-42.3,220.82-37.84,14.2.77,35.98,27.25,38.52,44.18,11.78,80.15,20.02,160.97,25.58,241.83,3.59,52.99,2.33,106.59-1.27,159.63-.88,13.82-18.4,26.55-28.31,39.78-6.32-14.01-17.6-27.81-18.01-42.01-3-103.02-2.5-206.23-6.12-309.25-.97-28.9-11.97-57.5-18.86-88.63"/><path d="M324.45,662.62c-42.51,43.4-87.56,37.85-122.47,13.61-18.09-12.54-24.01-50.56-25.67-77.61-7.69-123.54,3.78-245.84,33.17-366.17,2.24-9.13,6.32-17.79,9.51-26.63,4.89.46,9.85.88,14.7,1.35-2.81,44.84-6.51,89.7-8.36,134.54-3.91,92.9-8,185.71-8.38,278.61-.08,9.7,22.77,23.44,37.36,28.48,22.28,7.69,46.69,9.53,70.13,13.82"/><path d="M438.86,675.03c-10.2-11.78-17.51-20.24-24.9-28.71,11.5-6.43,23.54-18.78,34.25-17.7,10.61,1.19,19.75,15.77,29.56,24.51-11.47,6.42-22.85,12.85-38.9,21.9"/></svg>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
