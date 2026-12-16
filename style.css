@@ -99,7 +99,9 @@ h2 {
 .nav.is-scrolled .nav__icon img { width: 28px; }
 
 .nav__links { display: flex; gap: clamp(40px, 8vw, 140px); }
-.nav__links ul { list-style: none; margin: 0; padding: 0; }
+.nav__links ul { list-style: none; margin: 0; padding: 0; white-space: nowrap; }
+.nav__links ul:first-child { width: 7em; }
+.nav__links ul:last-child { width: 16.5em; }
 
 .nav a { text-decoration: none; }
 .nav__links a,
