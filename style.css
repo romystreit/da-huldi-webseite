@@ -94,9 +94,8 @@ h2 {
 }
 
 .nav__icon { display: inline-block; }
-.nav__icon img { width: 34px; transition: width .4s, rotate .6s; }
+.nav__icon img { width: 34px; transition: rotate .6s; }
 .nav__icon:hover img { rotate: -12deg; }
-.nav.is-scrolled .nav__icon img { width: 28px; }
 
 .nav__links { display: flex; gap: clamp(40px, 8vw, 140px); }
 .nav__links ul { list-style: none; margin: 0; padding: 0; white-space: nowrap; }
