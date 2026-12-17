@@ -95,7 +95,7 @@ h2 {
 
 .nav__icon { display: inline-block; }
 .nav__icon img { width: 34px; transition: rotate .6s; }
-.nav__icon:hover img { rotate: -12deg; }
+@media (hover: hover) { .nav__icon:hover img { rotate: -12deg; } }
 
 .nav__links { display: flex; gap: clamp(40px, 8vw, 140px); }
 .nav__links ul { list-style: none; margin: 0; padding: 0; white-space: nowrap; }
@@ -291,10 +291,12 @@ h2 {
 }
 .card--food   { transform: rotate(-3deg); }
 .card--drinks { transform: rotate(2.5deg) translateY(28px); }
-.card:hover,
-.card:focus-visible {
-  transform: rotate(0) translateY(-8px);
-  box-shadow: 0 40px 80px rgba(40, 12, 0, .5), 0 6px 14px rgba(40, 12, 0, .25);
+@media (hover: hover) {
+  .card:hover,
+  .card:focus-visible {
+    transform: rotate(0) translateY(-8px);
+    box-shadow: 0 40px 80px rgba(40, 12, 0, .5), 0 6px 14px rgba(40, 12, 0, .25);
+  }
 }
 
 /* doppelter Rahmen wie auf der gedruckten Karte */
@@ -569,4 +571,10 @@ a:focus-visible, button:focus-visible {
   font-size: clamp(2.2rem, 4.2vw, 3.4rem);
   line-height: 1.15;
   transform: rotate(-2deg);
+}
+
+/* ---------- Touch-Geräte: keine Animationen ---------- */
+@media (hover: none), (pointer: coarse) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }
