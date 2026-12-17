@@ -510,7 +510,7 @@ h2 {
 
 /* ---------- Mobile ---------- */
 @media (max-width: 860px) {
-  .nav { grid-template-columns: 1fr auto; padding: 16px 20px; }
+  .nav, .nav.is-scrolled { grid-template-columns: 1fr auto; padding: 16px 20px; }
   .nav__links, .nav__right { display: none; }
   .nav__toggle { display: flex; }
   .nav__icon svg { width: 30px; }
