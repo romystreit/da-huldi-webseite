@@ -276,30 +276,20 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: clamp(28px, 4vw, 56px);
+  gap: clamp(28px, 5vw, 72px);
 }
 
 .card {
   display: flex;
-  width: min(340px, 100%);
+  width: min(380px, 100%);
   padding: 14px;
   background: var(--beige);
   color: var(--gruen);
   text-decoration: none;
   box-shadow: 0 30px 60px rgba(40, 12, 0, .45), 0 4px 10px rgba(40, 12, 0, .25);
-  transition: transform .45s cubic-bezier(.2, .8, .2, 1), box-shadow .45s;
 }
 .card--food   { transform: rotate(-3deg); }
 .card--drinks { transform: rotate(2.5deg) translateY(28px); }
-.card--wine   { transform: rotate(-1.5deg); }
-.card__note { max-width: 24ch; font-size: .98rem; line-height: 1.5; color: var(--terracotta); }
-@media (hover: hover) {
-  .card:hover,
-  .card:focus-visible {
-    transform: rotate(0) translateY(-8px);
-    box-shadow: 0 40px 80px rgba(40, 12, 0, .5), 0 6px 14px rgba(40, 12, 0, .25);
-  }
-}
 
 /* doppelter Rahmen wie auf der gedruckten Karte */
 .card__inner {
@@ -332,7 +322,6 @@ h2 {
   border: 1px solid var(--terracotta);
   border-radius: 99px;
   color: var(--terracotta);
-  transition: background .3s, color .3s;
 }
 .card:hover .card__cta { background: var(--terracotta); color: var(--beige); }
 .card__h { width: 64px; height: 64px; }
@@ -398,6 +387,7 @@ h2 {
 .section--light .photo { box-shadow: 0 18px 40px rgba(80, 30, 0, .3); }
 .events { max-width: 760px; }
 .events p { margin: 0 auto 1.2rem; max-width: 56ch; }
+.events__buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 16px; }
 .events__lead { font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.45; }
 
 .button {
