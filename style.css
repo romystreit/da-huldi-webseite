@@ -341,7 +341,7 @@ h2 {
 .photo {
   margin: 0;
   padding: 12px 12px 30px;
-  background: var(--terracotta);
+  background: #8c8c77;
   box-shadow: 0 18px 40px rgba(50, 15, 0, .35);
   max-width: 420px;
   justify-self: center;
