@@ -382,11 +382,17 @@ h2 {
 }
 
 /* Events */
-.section--events {
+.section--events { text-align: center; }
+
+/* Helle Abschnitte: beiger Hintergrund, Terracotta-Schrift */
+.section--light,
+.divider--light {
   background: var(--beige);
   color: var(--terracotta);
-  text-align: center;
 }
+.divider--light::before,
+.divider--light::after { background: var(--terracotta); }
+.section--light .photo { box-shadow: 0 18px 40px rgba(80, 30, 0, .28), 0 0 0 1px rgba(174, 67, 30, .12); }
 .events { max-width: 760px; }
 .events p { margin: 0 auto 1.2rem; max-width: 56ch; }
 .events__lead { font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.45; }
@@ -400,7 +406,7 @@ h2 {
   text-decoration: none;
   transition: background .3s, color .3s;
 }
-.button:hover { background: var(--terracotta); color: var(--beige); border-color: var(--terracotta); }
+.button:hover { background: var(--beige); color: var(--terracotta); border-color: var(--beige); }
 
 /* ---------- Footer ---------- */
 .footer { padding: clamp(80px, 12vw, 140px) 0 28px; overflow: hidden; }
@@ -552,7 +558,7 @@ a:focus-visible, button:focus-visible {
   outline-offset: 4px;
   border-radius: 2px;
 }
-.section--events a:focus-visible { outline-color: var(--terracotta); }
+.section--light a:focus-visible { outline-color: var(--terracotta); }
 
 /* Burger Icon */
 .nav__toggle { width: 44px; height: 44px; padding: 0; align-items: center; justify-content: center; border: 0; }

@@ -62,7 +62,7 @@ document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
   /* Grösser über Links */
   document.addEventListener('mouseover', (e) => {
     pasta.classList.toggle('is-hover', !!e.target.closest('a, button'));
-    pasta.classList.toggle('on-light', !!e.target.closest('.section--events, .card'));
+    pasta.classList.toggle('on-light', !!e.target.closest('.section--light, .divider--light, .card'));
   });
 
   /* Klick: kleiner Spritzer */
