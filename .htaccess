@@ -1,0 +1,16 @@
+# Cache-Regeln fuer da Huldi (cyon / Apache)
+# HTML, CSS, JS und PDFs: Browser muss bei jedem Besuch kurz nachfragen,
+# ob es eine neue Version gibt. Ist nichts neu, kommt nur ein kurzes "304".
+# So sehen alle Besucher Aenderungen sofort.
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html?|css|js|pdf)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+
+  # Bilder, Icons und Schriften aendern sich selten: 1 Woche zwischenspeichern.
+  # Neue Versionen kommen trotzdem sofort, wenn ?v= hochgezaehlt wird.
+  <FilesMatch "\.(jpe?g|png|svg|webp|gif|ico|woff2?)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>
